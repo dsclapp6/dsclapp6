@@ -1,5 +1,6 @@
 # Darioush Clapp
 
+<i>ai writes my code</i>
 I study management and entrepreneurship at Rice. Most of what I build starts with something I wish I had.
 
 I got tired of switching between my degree audit and the course catalog, so I built [Visor](https://rice.visordp.com) to plan all four years in one place.
